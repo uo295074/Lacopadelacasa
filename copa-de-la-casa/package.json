@@ -1,0 +1,11 @@
+{
+  "name": "copa-de-la-casa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "build": "node --check api/game.js && node --check public/app.js",
+    "dev": "node --env-file-if-exists=.env.local server/dev.js"
+  }
+}
